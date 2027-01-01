@@ -1,0 +1,16 @@
+# CodeAlpha M1 - Data Analytics Internship
+# Required libraries for Tasks 1-4
+
+# Task 1: Web Scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Tasks 2 & 3: EDA & Visualization
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Task 4: Sentiment Analysis
+textblob>=0.17.1
+vaderSentiment>=3.3.2
